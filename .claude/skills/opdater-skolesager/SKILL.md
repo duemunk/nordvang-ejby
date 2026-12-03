@@ -19,6 +19,8 @@ Scriptet søger på tværs af alle udvalg og markerer hvert punkt `[NY]` eller `
 
 Hvis brugeren har givet et konkret link til et møde eller punkt, så tag udgangspunkt i det.
 
+Skolebestyrelsens egne referater ligger i [Drive-mappen](https://drive.google.com/drive/folders/1wy7QcmXD0iuhFbZv6E8iGdMmu9Gv28CH), men mappen bliver ikke altid opdateret. Referaterne sendes også til Børne- og Skoleudvalget som bilag til punktet "Referater og orientering fra bestyrelsesmøder på dagtilbuds- og skoleområdet" (filnavn fx "Skolebestyrelsesmøde 24.09.2026 Nordvangskolen / Ejbyskolen.PDF"). Tjek begge steder, og link til bilaget (`https://dagsorden.glostrup.dk/meeting/attachment/<id>`), når referatet ikke ligger i Drive.
+
 ## 2. Vurder hvert punkt
 
 Medtag et punkt, når det påvirker skolerne – især Nordvang/Ejby: klasser og distrikter, kapacitet og bygninger, skoleveje, SFO, økonomi og takster, specialområdet, skolebestyrelser, befolkningsprognoser og byggeri i Ejby, der giver flere børn. Spring rene formalia over (godkendelse af dagsorden, mødeplaner) og punkter, der kun nævner "skole" i forbifarten.
@@ -69,7 +71,21 @@ Siden "Sager efter tema" (`sager/`) bygges fra `data/sager.json`. Hver sag har `
 - Nye links til siden "Kilder og links" tilføjes i `data/links.json`.
 - Vedtager skolebestyrelsen et princip, eller ændres et princips status, så ret `data/principper.json` (siden "Principper"). Status er "vedtaget" (ikke offentliggjort endnu), "under arbejde", "gældende", "udkast" eller "mangler" (kræves, men findes ikke); `dato` er ÅÅÅÅ-MM-DD eller null. `grundlag` er en liste af links til de paragraffer, der kræver princippet, fx `[["Folkeskoleloven § 44, stk. 2, nr. 4", "https://www.retsinformation.dk/eli/lta/2026/870#P44"]]` (Retsinformation: `#P<paragraf>`; styrelsesvedtægtens bilag: `#page=<side>`), eller `[]`. Link aldrig til udkast – et princip med status "udkast" har `"links": []`.
 
-## 5. Byg siderne
+## 5. Skriv kun det, kilden siger
+
+Fejl, der er fundet før, og som skal undgås:
+
+- **Hvert tal, navn og udsagn skal stå i kilden.** Hav kildens ordlyd foran dig, når du skriver `x`, "Kort" og `lead`. Byt aldrig om på, hvad der er uklart, og hvad der er besluttet (fx "uklart, om skolepatruljen kommer" ≠ "uklart, om ønsket er meldt tilbage").
+- **Læs konklusionen, ikke kun resuméet.** Et resumé kan sige "forslag" eller "hvis budgetaftalen vedtages"; beslutningen nederst afgør, hvad der skete. Skriv det endelige udfald.
+- **Skeln mellem anbefaling og beslutning.** "I en årrække" fra administrationens anbefaling er ikke en beslutning; "godkendt" i et udvalg uden beslutningskompetence er en anbefaling.
+- **Hvem besluttede?** For skolebestyrelsen er `kind` "Besluttet" kun, når skolebestyrelsen selv besluttede. Skolelederens beslutning eller et punkt til orientering er "Orientering". "Høringssvar" bruges på det møde, hvor svaret vedtages eller sendes, ikke når retningen drøftes.
+- **Samme punkt, samme `kind`.** Står et referatpunkt i flere sager, skal det have samme `kind` alle steder.
+- **Nordvang eller Ejby?** Gælder kilden kun den ene matrikel, så skriv den, ikke "Nordvang/Ejby", og omvendt.
+- **Ingen forkortelser** i vores egen tekst: skriv "skolebestyrelsen", "Børne- og Skoleudvalget", "Kommunalbestyrelsen", "Økonomiudvalget" og "Glostrup Ejendomme" – ikke SB, BSU, KB, ØU eller GE. Ingen personnavne på skolebestyrelsens medlemmer; skriv rollen (formanden, næstformanden).
+- **Ret det gamle, når noget nyt sker.** Når en sag afgøres: opdatér sagens `status` og `lead`, fjern "afventes" fra tidligere hændelser, flyt rækken på forsiden til det seneste trin, og fjern kommende møder, der er afholdt. Tjek også `principper.json`, hvis sagen handler om et princip.
+- **Links kan dø.** Åben Dagsorden giver punkterne nye adresser, når referatet udgives. Link til referatversionen, og kør `python3 scripts/tjek_links.py`.
+
+## 6. Byg siderne
 
 ```bash
 python3 scripts/tjek_data.py
@@ -77,11 +93,11 @@ python3 scripts/byg_side.py
 python3 scripts/byg_sager.py
 ```
 
-`tjek_data.py` finder fejl i `data/` (forkert status, tema eller datoformat, ødelagt JSON). Ret dem, før du bygger. Samme tjek kører automatisk på GitHub ved hvert push og hver pull request, og det fejler også, hvis de byggede sider ikke passer med data.
+`tjek_data.py` finder fejl i `data/` (forkert status, tema, `kind` eller datoformat, ødelagt JSON, forbudte ord og forkortelser, forkert rækkefølge, kommende møder, der er afholdt). Ret dem, før du bygger. Kør også `python3 scripts/tjek_links.py`, som tjekker, at alle links virker (kræver net). Samme tjek kører automatisk på GitHub ved hvert push og hver pull request, og det fejler også, hvis de byggede sider ikke passer med data.
 
-Åbn `index.html`, `sager/index.html` og en sagsside lokalt, og tjek, at de ser rigtige ud.
+Åbn `index.html`, `sager/index.html` og en sagsside lokalt, og tjek, at de ser rigtige ud. Læs til sidst hver ny eller ændret tekst igen mod kilden.
 
-## 6. Send ændringen
+## 7. Send ændringen
 
 Commit data og de byggede filer sammen (`index.html`, `data/`, `sager/`, `principper/`, `kilder/`) med en kort dansk overskrift, fx "Tilføj referat fra Børne- og Skoleudvalget 02-12-2026".
 

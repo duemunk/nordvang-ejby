@@ -1,8 +1,8 @@
 {
- "opdateret": "2026-11-06",
+ "opdateret": "2026-12-03",
  "referater_fra_til": [
   "2024-08-15",
-  "2026-01-14"
+  "2026-10-26"
  ],
  "temaer": [
   {
@@ -46,20 +46,20 @@
   {
    "id": "klasser-2027",
    "topic": "klasser",
-   "status": "åben",
+   "status": "afgjort",
    "t": "0.-klasser og skoledistrikter 2027/28",
-   "lead": "Udvalget anbefaler 2 klasser på Nordvang og 2 i Ejby. Skolebestyrelsen ønskede 3 spor på Nordvang. Kommunalbestyrelsen beslutter.",
+   "lead": "Kommunalbestyrelsen valgte scenarie A (14–5): 2 0.-klasser på Nordvang og 2 i Ejby. Skolebestyrelsen ønskede 3 spor på Nordvang.",
    "events": [
     {
      "d": "2026-11-25",
      "src": "Kommunalbestyrelsen",
-     "kind": "Kommende",
-     "t": "Endelig beslutning ventes",
-     "x": "Kommunalbestyrelsen skal beslutte antal klasser og distriktsgrænser før indskrivningen. Dagsorden ikke publiceret.",
+     "kind": "Beslutning",
+     "t": "Scenarie A vedtaget 14–5",
+     "x": "Nordvang 2 og Ejby 2 0.-klasser, i alt 13; Vestervang får 3. O, U og V stemte for scenarie B med 3 klasser på Nordvang.",
      "links": [
       [
-       "Åben Dagsorden",
-       "https://dagsorden.glostrup.dk/meeting/4492"
+       "Punkt",
+       "https://dagsorden.glostrup.dk/meeting/agendaitem/print/127076/208492"
       ]
      ]
     },
@@ -86,6 +86,19 @@
       [
        "Høringssvar (PDF)",
        "https://dagsorden.glostrup.dk/meeting/attachment/248980"
+      ]
+     ]
+    },
+    {
+     "d": "2026-09-24",
+     "src": "Skolebestyrelsen",
+     "kind": "Orientering",
+     "t": "Distriktsændringerne i høring",
+     "x": "Skolelederen orienterede om, at distriktsændringerne er i høring.",
+     "links": [
+      [
+       "Referat 24-09-2026 (PDF)",
+       "https://dagsorden.glostrup.dk/meeting/attachment/252208"
       ]
      ]
     },
@@ -129,7 +142,7 @@
      "src": "Skolebestyrelsen",
      "kind": "Orientering",
      "t": "Lokalekapacitet og søskendegaranti",
-     "x": "Kapaciteten bliver mere udfordret; formanden undersøger fælles indsats med Søndervangs SB og følger op på søskendegaranti.",
+     "x": "Kapaciteten bliver mere udfordret; formanden har talt med formanden for skolebestyrelsen på Søndervang om at gå videre med kapacitetsudfordringerne på tværs og følger op på søskendegarantien.",
      "links": [
       [
        "Referat (PDF)",
@@ -187,9 +200,9 @@
     {
      "d": "2025-08-12",
      "src": "Skolebestyrelsen",
-     "kind": "Høringssvar",
-     "t": "Høringssvar om skoledistrikter",
-     "x": "SB anbefaler scenarie B pga. kapacitetsudfordringer; bufferen er for lille og skaber utryghed om, hvor børn skal gå.",
+     "kind": "Besluttet",
+     "t": "Skolebestyrelsen vil anbefale scenarie B",
+     "x": "Skolebestyrelsen vil anbefale scenarie B pga. kapacitetsudfordringer; bufferen er for lille og skaber utryghed om, hvor børn skal gå. Formanden skriver udkast.",
      "links": [
       [
        "Referat (PDF)",
@@ -201,7 +214,7 @@
      "d": "2025-08-12",
      "src": "Skolebestyrelsen",
      "kind": "Orientering",
-     "t": "Kapacitetsudfordringer på Nordvang og Ejby",
+     "t": "Kapacitetsudfordringer på Nordvang",
      "x": "Ekstra lokale på Broholm til 155.000 kr. ligger uden for rammen; plads til 8 klasser på mellemtrin og udskoling, behov for 9.",
      "links": [
       [
@@ -224,7 +237,7 @@
      "src": "Skolebestyrelsen",
      "kind": "Drøftet",
      "t": "Indskrivning og klasseloft",
-     "x": "Særlig proces for indskrivning til 0. årgang pga. to matrikler; SB holder fokus på dispensation fra klasseloftet.",
+     "x": "Særlig proces for indskrivning til 0. årgang pga. to matrikler; skolebestyrelsen holder fokus på dispensation fra klasseloftet.",
      "links": [
       [
        "Referat (PDF)",
@@ -293,7 +306,7 @@
      "src": "Skolebestyrelsen",
      "kind": "Høringssvar",
      "t": "Høringssvar om skoledistrikter og klasseoprettelse",
-     "x": "SB anbefaler scenarie B, er neutral over for A og C, fraråder D og ønsker dispensation fra klassekvotienten.",
+     "x": "Skolebestyrelsen anbefaler scenarie B, er neutral over for A og C, fraråder D og ønsker dispensation fra klassekvotienten.",
      "links": [
       [
        "Referat (PDF)",
@@ -332,10 +345,23 @@
      "src": "Skolebestyrelsen",
      "kind": "Orientering",
      "t": "Tre 6. klasser bliver til to 7. klasser",
-     "x": "SB orienteret om processen for sammenlægning; SB kan deltage i første forældremøde i 7. klasse.",
+     "x": "Skolebestyrelsen orienteret om processen for sammenlægning; skolebestyrelsen kan deltage i første forældremøde i 7. klasse.",
      "links": [
       [
        "Referat (PDF)",
+       "https://drive.google.com/file/d/13acRwsuqTh1-me2yQWknuBh_pGtn2FgR/view"
+      ]
+     ]
+    },
+    {
+     "d": "2025-05-19",
+     "src": "Skolebestyrelsen",
+     "kind": "Høringssvar",
+     "t": "Høringssvar om udskolingslinjer sendes",
+     "x": "Skolebestyrelsens høringssvar om udskolingslinjer sendes.",
+     "links": [
+      [
+       "Referat 19-05-2025 (PDF)",
        "https://drive.google.com/file/d/13acRwsuqTh1-me2yQWknuBh_pGtn2FgR/view"
       ]
      ]
@@ -401,7 +427,7 @@
      "src": "Skolebestyrelsen",
      "kind": "Høringssvar",
      "t": "Høringssvar: model A for udskoling",
-     "x": "Ekstraordinært møde: SB anbefaler model A, så skolen selv definerer udskolingen; bekymring for udsatte elever ved skift.",
+     "x": "Ekstraordinært møde: skolebestyrelsen anbefaler model A, så skolen selv definerer udskolingen; bekymring for udsatte elever ved skift.",
      "links": [
       [
        "Referat (PDF)",
@@ -414,7 +440,7 @@
      "src": "Skolebestyrelsen",
      "kind": "Orientering",
      "t": "Høring om ny udskolingsmodel på vej",
-     "x": "Høringsmateriale kommer 31. oktober med frist 13. november; alle skolebestyrelser ønsker en kommunalpolitiker med i SB.",
+     "x": "Høringsmateriale kommer 31. oktober med frist 13. november; alle skolebestyrelser ønsker en kommunalpolitiker med i skolebestyrelsen.",
      "links": [
       [
        "Referat (PDF)",
@@ -429,8 +455,21 @@
    "topic": "kapacitet",
    "status": "åben",
    "t": "Lokaler på Nordvang: Broholm og pavilloner",
-   "lead": "Broholm er ombygget til ekstra klasselokale. Pavilloner er sendt til budget 2027, og finansiering kommer i en selvstændig sag.",
+   "lead": "Ombygning af Broholm er godkendt. Scenarie A giver 2 0.-klasser på Nordvang i 2027/28 for at begrænse behovet for pavilloner, som stadig ikke er afklaret.",
    "events": [
+    {
+     "d": "2026-11-25",
+     "src": "Kommunalbestyrelsen",
+     "kind": "Beslutning",
+     "t": "To 0.-klasser skal lette presset",
+     "x": "Scenarie A opretter kun 2 0.-klasser på Nordvang i 2027/28 på grund af kapacitetspresset. Administrationen anbefaler to klasser i en årrække for at begrænse behovet for pavilloner.",
+     "links": [
+      [
+       "Punkt",
+       "https://dagsorden.glostrup.dk/meeting/agendaitem/print/127076/208492"
+      ]
+     ]
+    },
     {
      "d": "2026-11-04",
      "src": "Børne- og Skoleudvalget",
@@ -441,6 +480,32 @@
       [
        "Punkt",
        "https://dagsorden.glostrup.dk/meeting/agendaitem/print/126564/207536"
+      ]
+     ]
+    },
+    {
+     "d": "2026-09-24",
+     "src": "Skolebestyrelsen",
+     "kind": "Orientering",
+     "t": "Skimmel i Broholm udbedret",
+     "x": "Skimmelsvamp efter en tidligere vandskade er udbedret, og børnene er tilbage. Broholm er generelt i dårlig stand; skolebestyrelsen har foreslået en gentænkning af Broholm i sit budgethøringssvar.",
+     "links": [
+      [
+       "Referat 24-09-2026 (PDF)",
+       "https://dagsorden.glostrup.dk/meeting/attachment/252208"
+      ]
+     ]
+    },
+    {
+     "d": "2026-08-19",
+     "src": "Skolebestyrelsen",
+     "kind": "Orientering",
+     "t": "To klasselokaler mangler",
+     "x": "Der mangler to klasselokaler på Nordvang i næste skoleår, og kommunen foreslår pavilloner. Der er kapacitetsudfordringer på begge matrikler.",
+     "links": [
+      [
+       "Referat 19-08-2026 (PDF)",
+       "https://dagsorden.glostrup.dk/meeting/attachment/252204"
       ]
      ]
     },
@@ -474,7 +539,7 @@
      "d": "2026-01-14",
      "src": "Skolebestyrelsen",
      "kind": "Orientering",
-     "t": "Kapacitet på Broholm hos KB",
+     "t": "Kapacitet på Broholm hos Kommunalbestyrelsen",
      "x": "Kommunalbestyrelsen skal tage stilling til kapacitet på Broholm; placering af nyt dagtilbud i Ejby drøftes.",
      "links": [
       [
@@ -499,7 +564,7 @@
     {
      "d": "2025-09-22",
      "src": "Skolebestyrelsen",
-     "kind": "Besluttet",
+     "kind": "Høringssvar",
      "t": "Høringssvar om skoledistrikter vedtaget",
      "x": "Nordvang har 10 indskolingslokaler, men tre 0. klasser i 26/27 vil kræve 12 klasselokaler.",
      "links": [
@@ -513,7 +578,7 @@
      "d": "2025-08-12",
      "src": "Skolebestyrelsen",
      "kind": "Orientering",
-     "t": "Kapacitetsudfordringer på Nordvang og Ejby",
+     "t": "Kapacitetsudfordringer på Nordvang",
      "x": "Ekstra lokale på Broholm til 155.000 kr. ligger uden for rammen; plads til 8 klasser på mellemtrin og udskoling, behov for 9.",
      "links": [
       [
@@ -540,16 +605,29 @@
   {
    "id": "faglokaler",
    "topic": "kapacitet",
-   "status": "åben",
+   "status": "afgjort",
    "t": "Faglokaler og fysik/kemi",
    "lead": "Skolebestyrelsen og elevrådet ønsker nyt fysik/kemilokale. Puljen på 1,5 mio. kr. deles mellem skolerne.",
    "events": [
+    {
+     "d": "2026-10-26",
+     "src": "Skolebestyrelsen",
+     "kind": "Orientering",
+     "t": "Håb om nyt fysiklokale",
+     "x": "Ledelsen har et lille håb om et nyt fysiklokale. Fondsmidler til faglokaler blev drøftet; momsbetalingen er en udfordring.",
+     "links": [
+      [
+       "Referat 26-10-2026 (PDF)",
+       "https://drive.google.com/file/d/1Awf6FLgTW0G4_lX6M8bVUhGkwtTc56KE/view"
+      ]
+     ]
+    },
     {
      "d": "2026-06-03",
      "src": "Børne- og Skoleudvalget",
      "kind": "Orientering",
      "t": "Pulje til faglokaler fordelt",
-     "x": "1,5 mio. kr. i budget 2026. Nordvang/Ejby ønsker investeringer omkring fysik/kemi og biologi.",
+     "x": "1,5 mio. kr. i budget 2026. Nordvang prioriteres først med investeringer omkring fysik/kemi og biologi.",
      "links": [
       [
        "Punkt",
@@ -573,7 +651,7 @@
     {
      "d": "2025-09-22",
      "src": "Skolebestyrelsen",
-     "kind": "Besluttet",
+     "kind": "Høringssvar",
      "t": "Høringssvar til budget godkendt",
      "x": "Godkendt med tilføjelse om, at økonomien til faglokaler ikke står mål med behovet.",
      "links": [
@@ -614,7 +692,7 @@
      "src": "Skolebestyrelsen",
      "kind": "Orientering",
      "t": "National pulje til faglokaler",
-     "x": "Formanden har spurgt BSU-formanden om den nationale økonomi til nye faglokaler; svar afventes.",
+     "x": "Formanden har spurgt formanden for Børne- og Skoleudvalget om den nationale økonomi til nye faglokaler; svar afventes.",
      "links": [
       [
        "Referat (PDF)",
@@ -627,10 +705,23 @@
   {
    "id": "vedligehold",
    "topic": "kapacitet",
-   "status": "åben",
+   "status": "afgjort",
    "t": "Renovering og vedligehold",
-   "lead": "Renoveringen af Nordvang (13,0 mio. kr.) er afsluttet. Regnskabet venter på Kommunalbestyrelsen.",
+   "lead": "Renoveringen af Nordvang (13,0 mio. kr.) er afsluttet, og Kommunalbestyrelsen har godkendt regnskabet.",
    "events": [
+    {
+     "d": "2026-11-25",
+     "src": "Kommunalbestyrelsen",
+     "kind": "Beslutning",
+     "t": "Anlægsregnskab godkendt",
+     "x": "Regnskabet for renoveringen af Nordvang og indeklimaprojektet er godkendt.",
+     "links": [
+      [
+       "Punkt",
+       "https://dagsorden.glostrup.dk/meeting/agendaitem/print/127076/208496"
+      ]
+     ]
+    },
     {
      "d": "2026-11-04",
      "src": "Børne- og Skoleudvalget",
@@ -641,6 +732,32 @@
       [
        "Punkt",
        "https://dagsorden.glostrup.dk/meeting/agendaitem/print/126564/207540"
+      ]
+     ]
+    },
+    {
+     "d": "2026-09-24",
+     "src": "Skolebestyrelsen",
+     "kind": "Orientering",
+     "t": "Udetoiletter og stillads",
+     "x": "Udetoiletterne på begge matrikler trænger til opmærksomhed. Stilladset på Ejbyskolen fjernes i uge 42.",
+     "links": [
+      [
+       "Referat 24-09-2026 (PDF)",
+       "https://dagsorden.glostrup.dk/meeting/attachment/252208"
+      ]
+     ]
+    },
+    {
+     "d": "2025-11-04",
+     "src": "Skolebestyrelsen",
+     "kind": "Orientering",
+     "t": "Arbejdstilsynet på Ejbyskolen",
+     "x": "Arbejdstilsynet har været på besøg på Ejbyskolen.",
+     "links": [
+      [
+       "Referat 04-11-2025 (PDF)",
+       "https://drive.google.com/file/d/1hUSjtbewncjh8wq4MNiDvUfHtrpZJaM3/view"
       ]
      ]
     },
@@ -688,7 +805,7 @@
      "src": "Skolebestyrelsen",
      "kind": "Drøftet",
      "t": "Byggeaffald og Glostrup Ejendomme",
-     "x": "Udfordring med byggeaffald på Ejbyskolen; overvejes om 1-2 SB-medlemmer skal fokusere på samarbejdet med Glostrup Ejendomme.",
+     "x": "Udfordring med byggeaffald på Ejbyskolen; overvejes om 1-2 skolebestyrelsesmedlemmer skal fokusere på samarbejdet med Glostrup Ejendomme.",
      "links": [
       [
        "Referat (PDF)",
@@ -758,11 +875,37 @@
      "src": "Miljø-, Teknik- og Ejendomsudvalget",
      "kind": "Orientering",
      "t": "Ombygning af krydset",
-     "x": "Krydset Bjergbakkevej/Statenevej indsnævres, så det bliver mere overskueligt for skolebørn.",
+     "x": "1,5 mio. kr.: krydset får én bane i hver retning, hævet flade og gennemført fortov over Bjergbakkevej. Cykelbaner på Bjergbakkevej og 40 km/t på Statenevej (i dag 50).",
      "links": [
       [
        "Punkt",
-       "https://dagsorden.glostrup.dk/meeting/agendaitem/print/126304/207228"
+       "https://dagsorden.glostrup.dk/meeting/agendaitem/print/126668/207596"
+      ]
+     ]
+    },
+    {
+     "d": "2026-10-26",
+     "src": "Skolebestyrelsen",
+     "kind": "Orientering",
+     "t": "Fodgængerfelt etableret",
+     "x": "Der er kommet et fodgængerfelt. Dialogen med forvaltningen om sikker skolevej i Ejby fortsætter.",
+     "links": [
+      [
+       "Referat 26-10-2026 (PDF)",
+       "https://drive.google.com/file/d/1Awf6FLgTW0G4_lX6M8bVUhGkwtTc56KE/view"
+      ]
+     ]
+    },
+    {
+     "d": "2026-09-24",
+     "src": "Skolebestyrelsen",
+     "kind": "Orientering",
+     "t": "Fodgængerfelt på vej",
+     "x": "Der kommer et fodgængerfelt ved Ejbyskolen.",
+     "links": [
+      [
+       "Referat 24-09-2026 (PDF)",
+       "https://dagsorden.glostrup.dk/meeting/attachment/252208"
       ]
      ]
     },
@@ -822,8 +965,8 @@
      "d": "2026-01-14",
      "src": "Skolebestyrelsen",
      "kind": "Drøftet",
-     "t": "SB prioriterer trafikindsatser",
-     "x": "Mangel på lys ved Nordvangs lille skolegård; midler kan bruges til kampagner og trafikpolitik; SB melder prioriteringer tilbage.",
+     "t": "Skolebestyrelsen prioriterer trafikindsatser",
+     "x": "Midlerne til sikre skoleveje gælder både Ejbyskolen og Nordvangskolen og kan også bruges til kampagner og trafikpolitik. Mangel på lys ved Nordvangs lille skolegård blev nævnt. Skolebestyrelsen melder prioriteringer tilbage.",
      "links": [
       [
        "Referat (PDF)",
@@ -836,7 +979,7 @@
      "src": "Skolebestyrelsen",
      "kind": "Orientering",
      "t": "Skolepatrulje på Ejby",
-     "x": "Uklart om skolepatrulje etableres; skolen ønsker den, men det kræver fodgængerovergang; meldt tilbage til forvaltningen.",
+     "x": "Skolen ønsker en skolepatrulje på Ejbyskolen, hvilket kræver en fodgængerovergang. Det er uklart, om ønsket er meldt tilbage til forvaltningen.",
      "links": [
       [
        "Referat (PDF)",
@@ -871,6 +1014,32 @@
      ]
     },
     {
+     "d": "2025-04-24",
+     "src": "Skolebestyrelsen",
+     "kind": "Orientering",
+     "t": "Trafikmøde i maj",
+     "x": "Møde om trafik 7. eller 8. maj med en repræsentant fra skolebestyrelsen. Politisk opbakning til at arbejde med trafik; konkrete projekter er lettest.",
+     "links": [
+      [
+       "Referat 24-04-2025 (PDF)",
+       "https://drive.google.com/file/d/1n53TvLaMS_t_TL7Eg1Jbrafa7l3PQP_P/view"
+      ]
+     ]
+    },
+    {
+     "d": "2024-12-10",
+     "src": "Skolebestyrelsen",
+     "kind": "Orientering",
+     "t": "Trafikmidlerne er brugt",
+     "x": "Svar om trafik: pengene er brugt. Der følges op.",
+     "links": [
+      [
+       "Referat 10-12-2024 (PDF)",
+       "https://drive.google.com/file/d/1Y0t-Levphq80UmjBnn5Bq2Tb5IHAtw1O/view"
+      ]
+     ]
+    },
+    {
      "d": "2024-11-20",
      "src": "Skolebestyrelsen",
      "kind": "Orientering",
@@ -888,7 +1057,7 @@
      "src": "Skolebestyrelsen",
      "kind": "Orientering",
      "t": "Restpulje til trafiksikkerhed i Ejby",
-     "x": "SB har sendt forslag til brug af restpuljen; involveringsproces følger, når trafiksikkerhedsplanen er vedtaget.",
+     "x": "Skolebestyrelsen har sendt forslag til brug af restpuljen; involveringsproces følger, når trafiksikkerhedsplanen er vedtaget.",
      "links": [
       [
        "Referat (PDF)",
@@ -916,8 +1085,47 @@
    "topic": "mobil",
    "status": "åben",
    "t": "Mobil- og skærmpolitik",
-   "lead": "Skolebestyrelsen arbejder på en politik med regler pr. afdeling. Elever og kontaktforældre er hørt.",
+   "lead": "Skolebestyrelsen arbejder på et princip om digitale enheder. Skolen sender udkastet til elevrådsrepræsentanterne, og et revideret udkast kommer på næste møde.",
    "events": [
+    {
+     "d": "2026-10-26",
+     "src": "Skolebestyrelsen",
+     "kind": "Drøftet",
+     "t": "Udkast til princip om digitale enheder",
+     "x": "Bred opbakning til udkastet, men ikke enighed om, om telefoner og ure skal ligestilles. Skolen sender det til elevrådsrepræsentanterne, og et revideret udkast kommer på næste møde.",
+     "links": [
+      [
+       "Referat 26-10-2026 (PDF)",
+       "https://drive.google.com/file/d/1Awf6FLgTW0G4_lX6M8bVUhGkwtTc56KE/view"
+      ]
+     ]
+    },
+    {
+     "d": "2026-09-24",
+     "src": "Skolebestyrelsen",
+     "kind": "Drøftet",
+     "t": "Afsæt til princip om digitale enheder",
+     "x": "Drøftelsen omfattede telefoner, smarture, transport mellem matriklerne, ansatte, forældre, spilledag i SFO, sociale medier, skærmbrug og AI.",
+     "links": [
+      [
+       "Referat 24-09-2026 (PDF)",
+       "https://dagsorden.glostrup.dk/meeting/attachment/252208"
+      ]
+     ]
+    },
+    {
+     "d": "2026-08-19",
+     "src": "Skolebestyrelsen",
+     "kind": "Orientering",
+     "t": "Regler for mobiltelefoner",
+     "x": "Skolebestyrelsen skal udarbejde regler eller principper for mobiltelefoner.",
+     "links": [
+      [
+       "Referat 19-08-2026 (PDF)",
+       "https://dagsorden.glostrup.dk/meeting/attachment/252204"
+      ]
+     ]
+    },
     {
      "d": "2026-01-14",
      "src": "Skolebestyrelsen",
@@ -949,7 +1157,7 @@
      "src": "Skolebestyrelsen",
      "kind": "Drøftet",
      "t": "Elever vil have mobil i 12-pausen",
-     "x": "Få aktiviteter giver ønske om mobil i pausen; SB ønsker elevernes input til alternative pauseaktiviteter.",
+     "x": "Få aktiviteter giver ønske om mobil i pausen; skolebestyrelsen ønsker elevernes input til alternative pauseaktiviteter.",
      "links": [
       [
        "Referat (PDF)",
@@ -962,7 +1170,7 @@
      "src": "Skolebestyrelsen",
      "kind": "Drøftet",
      "t": "Retning for mobil- og skærmpolitik",
-     "x": "Mobil og skærm håndteres hver for sig med regler pr. afdeling; digitale enheder skal fremme undervisning eller dannelse; elever høres.",
+     "x": "Mobil og skærm håndteres hver for sig med forskellige regler for indskoling, mellemtrin og udskoling; brugen af digitale enheder skal være undervisnings- eller dannelsesfremmende, evt. som princip; eleverne skal høres.",
      "links": [
       [
        "Referat (PDF)",
@@ -1045,11 +1253,24 @@
      ]
     },
     {
+     "d": "2025-03-18",
+     "src": "Skolebestyrelsen",
+     "kind": "Orientering",
+     "t": "Opfølgning på Chromebook-sagen",
+     "x": "Skolelederen skriver til skolebestyrelsen, som derefter tager stilling til den videre håndtering.",
+     "links": [
+      [
+       "Referat 18-03-2025 (PDF)",
+       "https://drive.google.com/file/d/1FKHqQfEjiwsc0Ti8oDwhIZEDIc4GdYoV/view"
+      ]
+     ]
+    },
+    {
      "d": "2025-02-12",
      "src": "Skolebestyrelsen",
      "kind": "Orientering",
      "t": "Chromebooks",
-     "x": "Skolen holder fast i rammen for brug af chromebooks; forældrenes spørgsmål sendt til forvaltningen, som inviteres til SB.",
+     "x": "Skolen holder fast i rammen for brug af chromebooks; forældrenes spørgsmål sendt til forvaltningen, som inviteres til skolebestyrelsen.",
      "links": [
       [
        "Referat (PDF)",
@@ -1114,7 +1335,7 @@
   {
    "id": "sfo-drift",
    "topic": "sfo",
-   "status": "åben",
+   "status": "afgjort",
    "t": "SFO på Nordvang og Ejby",
    "lead": "Ny takst for SFO I i budget 2027. Skolebestyrelsen ønsker oplæg om den længere åbningstid.",
    "events": [
@@ -1123,7 +1344,7 @@
      "src": "Kommunalbestyrelsen",
      "kind": "Beslutning",
      "t": "Budget 2027: lavere SFO-takst",
-     "x": "Budgetaftalen foreslår SFO I sænket fra 1.958 til 1.709 kr. om måneden og minimumsnormering i tidlig skolestart.",
+     "x": "Budgetaftalen vedtaget 18–1: SFO I sænkes fra 1.958 til 1.709 kr. om måneden, og der indføres minimumsnormering i tidlig skolestart.",
      "links": [
       [
        "Punkt",
@@ -1149,7 +1370,7 @@
      "src": "Skolebestyrelsen",
      "kind": "Drøftet",
      "t": "Timefordelingsplan 25/26",
-     "x": "Oplægget gennemgået; SB ønsker oplæg om pædagogikken ved øget SFO-åbningstid og om delelokaler.",
+     "x": "Oplægget gennemgået; skolebestyrelsen ønsker oplæg om pædagogikken ved øget SFO-åbningstid og om delelokaler.",
      "links": [
       [
        "Referat (PDF)",
@@ -1206,6 +1427,19 @@
    "lead": "Skolebestyrelsen har prioriteret lejrskoler, fysik/kemi, vedligehold, lokal pedel og kapacitet.",
    "events": [
     {
+     "d": "2026-10-26",
+     "src": "Skolebestyrelsen",
+     "kind": "Orientering",
+     "t": "Ledelseskapaciteten",
+     "x": "Afdelingslederstillingen på Nordvang er genopslået. Der mangler 504.106 kr. for at ansætte to afdelingsledere; de forældrevalgte skriver deres anbefalinger til ledelsen.",
+     "links": [
+      [
+       "Referat 26-10-2026 (PDF)",
+       "https://drive.google.com/file/d/1Awf6FLgTW0G4_lX6M8bVUhGkwtTc56KE/view"
+      ]
+     ]
+    },
+    {
      "d": "2026-10-07",
      "src": "Kommunalbestyrelsen",
      "kind": "Beslutning",
@@ -1215,6 +1449,32 @@
       [
        "Punkt",
        "https://dagsorden.glostrup.dk/meeting/agendaitem/print/125677/206397"
+      ]
+     ]
+    },
+    {
+     "d": "2026-09-24",
+     "src": "Skolebestyrelsen",
+     "kind": "Orientering",
+     "t": "Budgetaftalen for 2027",
+     "x": "Der spares på centraladministrationen. Der er afsat penge til at omdanne dagtilbuddet ved Ejbyskolen til skole, så Ejbyskolen kan blive fuldt to-sporet fra 0. til 6. årgang.",
+     "links": [
+      [
+       "Referat 24-09-2026 (PDF)",
+       "https://dagsorden.glostrup.dk/meeting/attachment/252208"
+      ]
+     ]
+    },
+    {
+     "d": "2026-08-19",
+     "src": "Skolebestyrelsen",
+     "kind": "Orientering",
+     "t": "Høring om spareforslag",
+     "x": "Forvaltningen laver et bruttokatalog af spareforslag, som skolebestyrelsen høres om. Skolebestyrelsen er inviteret til dialogforum 9. september.",
+     "links": [
+      [
+       "Referat 19-08-2026 (PDF)",
+       "https://dagsorden.glostrup.dk/meeting/attachment/252204"
       ]
      ]
     },
@@ -1275,7 +1535,7 @@
      "src": "Skolebestyrelsen",
      "kind": "Orientering",
      "t": "Foreslåede besparelser",
-     "x": "Formanden har koordineret med de andre skolebestyrelser; forslaget er sendt til Økonomiudvalget uden indstilling.",
+     "x": "Formanden har været i kontakt med de andre skolebestyrelser om de foreslåede besparelser. Børne- og Skoleudvalget drøftede forslaget uden at beslutte og sendte det videre til Økonomiudvalget uden indstilling.",
      "links": [
       [
        "Referat (PDF)",
@@ -1288,7 +1548,7 @@
      "src": "Skolebestyrelsen",
      "kind": "Orientering",
      "t": "Oplæg om skoleøkonomi",
-     "x": "Ca. 95 % af budgettet er løn; SB's råderum er øvrig undervisning og drift; budget godkendes i marts.",
+     "x": "Ca. 95 % af budgettet er løn; skolebestyrelsens råderum er øvrig undervisning og drift; budget godkendes i marts.",
      "links": [
       [
        "Referat (PDF)",
@@ -1301,7 +1561,7 @@
      "src": "Skolebestyrelsen",
      "kind": "Høringssvar",
      "t": "Høringssvar om tildelingsmodel",
-     "x": "SB anbefaler ikke barselsmodellen, ønsker hurtig evaluering og ingen udligning mellem skolerne på baggrund af socioøkonomi.",
+     "x": "Skolebestyrelsen anbefaler ikke barselsmodellen, ønsker hurtig evaluering og ingen udligning mellem skolerne på baggrund af socioøkonomi.",
      "links": [
       [
        "Referat (PDF)",
@@ -1327,16 +1587,29 @@
   {
    "id": "special",
    "topic": "special",
-   "status": "åben",
+   "status": "afgjort",
    "t": "Specialområdet",
-   "lead": "Skolerne udvikler mellemformer inden for skolerammen. Rammeaftalen for specialområdet 2027–2028 afventer Kommunalbestyrelsen.",
+   "lead": "Skolerne udvikler mellemformer inden for skolerammen. Rammeaftalen for specialområdet 2027–2028 er godkendt.",
    "events": [
+    {
+     "d": "2026-11-25",
+     "src": "Kommunalbestyrelsen",
+     "kind": "Beslutning",
+     "t": "Rammeaftale 2027–2028 godkendt",
+     "x": "Rammeaftalen for det højt specialiserede socialområde, hvor specialundervisningsområdet indgår, er godkendt.",
+     "links": [
+      [
+       "Punkt",
+       "https://dagsorden.glostrup.dk/meeting/agendaitem/print/127076/208488"
+      ]
+     ]
+    },
     {
      "d": "2026-11-04",
      "src": "Børne- og Skoleudvalget",
      "kind": "Anbefaling",
      "t": "Rammeaftale 2027–2028 for specialområdet",
-     "x": "Specialundervisningsområdet indgår i rammeaftalen. Udvalget godkendte indstillingen; Kommunalbestyrelsens beslutning afventes.",
+     "x": "Specialundervisningsområdet indgår i rammeaftalen. Anbefalet godkendt.",
      "links": [
       [
        "Punkt",
@@ -1358,6 +1631,19 @@
      ]
     },
     {
+     "d": "2026-10-26",
+     "src": "Skolebestyrelsen",
+     "kind": "Orientering",
+     "t": "Elever med særlige behov",
+     "x": "Skolen prioriterer tidlig indsats. Flere børn segregeres til specialtilbud, og der mangler pladser i Glostrup. En ny bekendtgørelse indfører bl.a. forstærket undervisning.",
+     "links": [
+      [
+       "Referat 26-10-2026 (PDF)",
+       "https://drive.google.com/file/d/1Awf6FLgTW0G4_lX6M8bVUhGkwtTc56KE/view"
+      ]
+     ]
+    },
+    {
      "d": "2026-10-21",
      "src": "Kommunalbestyrelsen",
      "kind": "Orientering",
@@ -1367,6 +1653,19 @@
       [
        "Punkt",
        "https://dagsorden.glostrup.dk/meeting/agendaitem/print/125864/206740"
+      ]
+     ]
+    },
+    {
+     "d": "2026-09-24",
+     "src": "Skolebestyrelsen",
+     "kind": "Orientering",
+     "t": "Penge til specialtilbud i budgettet",
+     "x": "Budgetaftalen afsætter mange penge til at holde hånden under specialtilbud.",
+     "links": [
+      [
+       "Referat 24-09-2026 (PDF)",
+       "https://dagsorden.glostrup.dk/meeting/attachment/252208"
       ]
      ]
     },
@@ -1449,7 +1748,7 @@
      "src": "Skolebestyrelsen",
      "kind": "Drøftet",
      "t": "Aflysning af timer i udskolingen",
-     "x": "SB overvejer aflysning af lektioner i udskolingen, når en vikar ikke kan gennemføre fx faglokaleundervisning; evalueres i elevrådet.",
+     "x": "Skolebestyrelsen overvejer aflysning af lektioner i udskolingen, når en vikar ikke kan gennemføre fx faglokaleundervisning; evalueres i elevrådet.",
      "links": [
       [
        "Referat (PDF)",
@@ -1489,8 +1788,8 @@
    "id": "trivselsprincip",
    "topic": "trivsel",
    "status": "åben",
-   "t": "Principper for trivsel og skole-hjem",
-   "lead": "Skole-hjem-principper er klar til vedtagelse. Trivselsprincipper drøftes med medarbejdere og elevråd.",
+   "t": "Skolebestyrelsens principper",
+   "lead": "Principper for klassedannelse og kommunikation er vedtaget. Skole-hjem-principper er klar til vedtagelse, og trivselsprincipper drøftes med medarbejdere og elevråd.",
    "events": [
     {
      "d": "2025-12-02",
@@ -1523,7 +1822,7 @@
      "src": "Skolebestyrelsen",
      "kind": "Drøftet",
      "t": "Status på indsatsområder",
-     "x": "Udkast til trivselsprincip på vej, så SB kan føre tilsyn; SB er optaget af sygefravær; trafikspørgsmål sendt til Glostrup Ejendomme.",
+     "x": "Udkast til trivselsprincip på vej, så skolebestyrelsen kan føre tilsyn; skolebestyrelsen er optaget af sygefravær; trafikspørgsmål sendt til Glostrup Ejendomme.",
      "links": [
       [
        "Referat (PDF)",
@@ -1590,14 +1889,14 @@
    "topic": "trivsel",
    "status": "afgjort",
    "t": "Skolemad",
-   "lead": "Nordvang/Ejby kom ikke med i det nationale forsøg, men har sit eget projekt.",
+   "lead": "Mellemtrinnet på Nordvang/Ejby er med i det nationale skolemadsforsøg 2026–2028: Nordvang med 15 kr. pr. måltid, Ejby fuldt betalt.",
    "events": [
     {
      "d": "2026-05-06",
      "src": "Børne- og Skoleudvalget",
      "kind": "Orientering",
      "t": "Status på skolemadsforsøg",
-     "x": "Nationalt forsøg 2026–2028 med tre modeller for betaling.",
+     "x": "Mellemtrinnet deltager i det nationale forsøg 2026–2028: Nordvang 15 kr. pr. måltid, Ejby gratis.",
      "links": [
       [
        "Punkt",
@@ -1638,8 +1937,21 @@
    "topic": "bestyrelse",
    "status": "afgjort",
    "t": "Valg til skolebestyrelsen 2026",
-   "lead": "Nye regler for valg af forældrerepræsentanter er godkendt. Ny skolebestyrelse fra skoleåret 2026/27.",
+   "lead": "Nye regler for valg af forældrerepræsentanter er godkendt. Den nye skolebestyrelse konstituerede sig 19. august 2026.",
    "events": [
+    {
+     "d": "2026-08-19",
+     "src": "Skolebestyrelsen",
+     "kind": "Besluttet",
+     "t": "Ny skolebestyrelse konstitueret",
+     "x": "Forperson og næstforperson valgt, forretningsordenen godkendt, og et medlem af kommunalbestyrelsen ønskes med på møderne.",
+     "links": [
+      [
+       "Referat 19-08-2026 (PDF)",
+       "https://dagsorden.glostrup.dk/meeting/attachment/252204"
+      ]
+     ]
+    },
     {
      "d": "2026-01-07",
      "src": "Børne- og Skoleudvalget",
@@ -1658,7 +1970,7 @@
      "src": "Skolebestyrelsen",
      "kind": "Besluttet",
      "t": "Nye valgregler godkendt",
-     "x": "Nye regler for valg af forældrerepræsentanter til SB er godkendt.",
+     "x": "Nye regler for valg af forældrerepræsentanter til skolebestyrelsen er godkendt.",
      "links": [
       [
        "Referat (PDF)",
@@ -1670,7 +1982,7 @@
      "d": "2025-09-22",
      "src": "Skolebestyrelsen",
      "kind": "Drøftet",
-     "t": "Nye regler for valg til SB",
+     "t": "Nye regler for valg til skolebestyrelsen",
      "x": "Kommunens forslag til valgregler for forældrerepræsentanter behandlet; der skrives svar, og fælles ramme for forårets valg drøftes.",
      "links": [
       [
@@ -1705,8 +2017,8 @@
      "d": "2025-12-02",
      "src": "Skolebestyrelsen",
      "kind": "Besluttet",
-     "t": "SB ønsker vederlag",
-     "x": "Når pengene ikke kan tilfalde skolen, ønsker SB at få vederlag; personaleafdelingen kontaktes.",
+     "t": "Skolebestyrelsen ønsker vederlag",
+     "x": "Når pengene ikke kan tilfalde skolen, ønsker skolebestyrelsen at få vederlag; personaleafdelingen kontaktes.",
      "links": [
       [
        "Referat (PDF)",
@@ -1718,7 +2030,7 @@
      "d": "2025-11-04",
      "src": "Skolebestyrelsen",
      "kind": "Udsat",
-     "t": "Vederlag til SB",
+     "t": "Vederlag til skolebestyrelsen",
      "x": "Orientering om vederlag; sættes på næste møde som beslutningspunkt.",
      "links": [
       [
@@ -1728,15 +2040,41 @@
      ]
     },
     {
+     "d": "2025-09-22",
+     "src": "Skolebestyrelsen",
+     "kind": "Udsat",
+     "t": "Vederlag genbesøges",
+     "x": "Beslutningen om vederlag til skolebestyrelsen skal genbesøges ved næste møde.",
+     "links": [
+      [
+       "Referat 22-09-2025 (PDF)",
+       "https://drive.google.com/file/d/1BkyLUyezBYu8PedT2F0RAwXykRqTDqvO/view"
+      ]
+     ]
+    },
+    {
      "d": "2024-10-22",
      "src": "Skolebestyrelsen",
      "kind": "Besluttet",
-     "t": "Vederlag til SB-medlemmer",
+     "t": "Vederlag til skolebestyrelsesmedlemmer",
      "x": "Vederlag gives kun, hvis det ikke tages fra skolens budget; skolelederen undersøger finansieringen.",
      "links": [
       [
        "Referat (PDF)",
        "https://drive.google.com/file/d/1SiiOXSrFxVqhgRB6Emc0iKbpCERpvMGa/view"
+      ]
+     ]
+    },
+    {
+     "d": "2024-08-15",
+     "src": "Skolebestyrelsen",
+     "kind": "Orientering",
+     "t": "Honorar tages op senere",
+     "x": "Honorar for skolebestyrelsesarbejde tages op på et kommende møde.",
+     "links": [
+      [
+       "Referat 15-08-2024 (PDF)",
+       "https://drive.google.com/file/d/1wTpti6snhNOSkoKgUDtJNk0lmrHO4C3-/view"
       ]
      ]
     }
@@ -1747,14 +2085,14 @@
    "topic": "bestyrelse",
    "status": "åben",
    "t": "Dialog med politikerne",
-   "lead": "Valgmøde på Nordvang før kommunalvalget. Dialogmøde med udvalget 9. november 2026.",
+   "lead": "Valgmøde på Nordvang før kommunalvalget. Dialogmøde mellem udvalget og skolebestyrelserne var planlagt til 9. november 2026.",
    "events": [
     {
-     "d": "2026-11-09",
+     "d": "2026-11-04",
      "src": "Børne- og Skoleudvalget",
-     "kind": "Kommende",
-     "t": "Dialogmøde med skolebestyrelserne",
-     "x": "Tema: skolernes egen identitet og udvikling og dialogen med udvalget.",
+     "kind": "Orientering",
+     "t": "Dialogmøde 9. november varslet",
+     "x": "Dialogmøde mellem udvalget og skolebestyrelserne 9. november. Tema: skolernes egen identitet og udvikling og dialogen med udvalget.",
      "links": [
       [
        "Punkt",
@@ -1776,6 +2114,32 @@
      ]
     },
     {
+     "d": "2025-09-22",
+     "src": "Skolebestyrelsen",
+     "kind": "Orientering",
+     "t": "Fælles valgmøde 29. oktober",
+     "x": "Fælles valgmøde på Nordvangskolen 29. oktober med fokus på folkeskolen.",
+     "links": [
+      [
+       "Referat 22-09-2025 (PDF)",
+       "https://drive.google.com/file/d/1BkyLUyezBYu8PedT2F0RAwXykRqTDqvO/view"
+      ]
+     ]
+    },
+    {
+     "d": "2025-03-18",
+     "src": "Skolebestyrelsen",
+     "kind": "Orientering",
+     "t": "Fælles valgmøde overvejes",
+     "x": "Formandskaberne i skolebestyrelserne overvejer at invitere til et fælles valgmøde med politikerne.",
+     "links": [
+      [
+       "Referat 18-03-2025 (PDF)",
+       "https://drive.google.com/file/d/1FKHqQfEjiwsc0Ti8oDwhIZEDIc4GdYoV/view"
+      ]
+     ]
+    },
+    {
      "d": "2025-02-12",
      "src": "Skolebestyrelsen",
      "kind": "Besluttet",
@@ -1793,7 +2157,7 @@
      "src": "Skolebestyrelsen",
      "kind": "Besluttet",
      "t": "Skolebestyrelsen konstitueret",
-     "x": "Formand og næstformand valgt; SB anmoder om, at et medlem fra BSU deltager i møderne.",
+     "x": "Formand og næstformand valgt; skolebestyrelsen anmoder om, at et medlem fra Børne- og Skoleudvalget deltager i møderne.",
      "links": [
       [
        "Referat (PDF)",
