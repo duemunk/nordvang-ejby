@@ -1,6 +1,6 @@
 # Glostrup – skolesager for Nordvang/Ejby
 
-Opdateret 03-12-2026.
+Opdateret 04-12-2026.
 
 Politiske sager, der rammer Nordvang/Ejby – fra alle udvalg i Glostrup Kommune. Nyeste først. Dato fører til mødet, sag til punktet.
 

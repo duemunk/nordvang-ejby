@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-03",
+ "opdateret": "2026-12-04",
  "referater_fra_til": [
   "2024-08-15",
   "2026-10-26"
@@ -2085,8 +2085,21 @@
    "topic": "bestyrelse",
    "status": "åben",
    "t": "Dialog med politikerne",
-   "lead": "Valgmøde på Nordvang før kommunalvalget. Dialogmøde mellem udvalget og skolebestyrelserne var planlagt til 9. november 2026.",
+   "lead": "Valgmøde på Nordvang før kommunalvalget. Dialogmødet mellem udvalget og skolebestyrelserne blev holdt 9. november 2026.",
    "events": [
+    {
+     "d": "2026-12-02",
+     "src": "Børne- og Skoleudvalget",
+     "kind": "Orientering",
+     "t": "Dialogmødet 9. november er holdt",
+     "x": "Formanden orienterede om dialogmødet 9. november 2026 mellem udvalget og skolernes bestyrelser, \"suppleret af ledelse og fællestillidsrepræsentanter\". Beslutningen lyder: \"Intet til orientering.\"",
+     "links": [
+      [
+       "Punkt",
+       "https://dagsorden.glostrup.dk/meeting/agendaitem/print/127216/208608"
+      ]
+     ]
+    },
     {
      "d": "2026-11-04",
      "src": "Børne- og Skoleudvalget",
