@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-04",
+ "opdateret": "2026-12-19",
  "referater_fra_til": [
   "2024-08-15",
   "2026-10-26"
@@ -455,8 +455,21 @@
    "topic": "kapacitet",
    "status": "åben",
    "t": "Lokaler på Nordvang: Broholm og pavilloner",
-   "lead": "Ombygning af Broholm er godkendt. Scenarie A giver 2 0.-klasser på Nordvang i 2027/28 for at begrænse behovet for pavilloner, som stadig ikke er afklaret.",
+   "lead": "Ombygning af Broholm er godkendt. Scenarie A giver 2 0.-klasser på Nordvang i 2027/28. Administrationen foreslår et ekstra klasselokale på administrationsgangen til august 2027.",
    "events": [
+    {
+     "d": "2027-01-06",
+     "src": "Børne- og Skoleudvalget",
+     "kind": "Kommende",
+     "t": "Ekstra klasselokale på administrationsgangen",
+     "x": "Administrationen foreslår 1 klasselokale med grupperum på Nordvangskolens administrationsgang, klar til august 2027, til ca. 750.000 kr. Det finansieres af et mindreforbrug på 970.000 kr. på specialundervisningstilbuddet på Leragergård. Kommunalbestyrelsen har beslutningskompetencen.",
+     "links": [
+      [
+       "Punkt",
+       "https://dagsorden.glostrup.dk/meeting/agendaitem/print/127568/209484"
+      ]
+     ]
+    },
     {
      "d": "2026-11-25",
      "src": "Kommunalbestyrelsen",
@@ -1414,6 +1427,28 @@
       [
        "Referat (PDF)",
        "https://drive.google.com/file/d/1RUvdlHW_4YJo62J3y5JXN_9-YGca3_n2/view"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "budgettildeling",
+   "topic": "oekonomi",
+   "status": "åben",
+   "t": "Budgettildeling efter klassebehov",
+   "lead": "Budgetaftalen for 2027 kræver nye kriterier, så skolerne får budget efter klassebehovet. Forslaget skal i høring hos skolebestyrelserne.",
+   "events": [
+    {
+     "d": "2027-01-06",
+     "src": "Børne- og Skoleudvalget",
+     "kind": "Kommende",
+     "t": "Forslag sendes måske i høring",
+     "x": "Klassebehovet beregnes pr. klassetrin ud fra elevantallet og klasseloftet minus to elever. Ændringen gælder fra skoleåret 2027/28. Nordvangskolen inkl. afdeling Ejby har fem 6. klasser med 91 elever, og på Nordvang er der \"allerede en proces i gang\" for at lægge tre 7. klasser med 51 elever sammen til to. Besparelsen er 1.066.000 kr. i 2027 og 5.509.000 kr. i 2030.",
+     "links": [
+      [
+       "Punkt",
+       "https://dagsorden.glostrup.dk/meeting/agendaitem/print/127568/209480"
       ]
      ]
     }

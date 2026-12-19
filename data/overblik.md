@@ -1,12 +1,14 @@
 # Glostrup – skolesager for Nordvang/Ejby
 
-Opdateret 04-12-2026.
+Opdateret 19-12-2026.
 
 Politiske sager, der rammer Nordvang/Ejby – fra alle udvalg i Glostrup Kommune. Nyeste først. Dato fører til mødet, sag til punktet.
 
 ## Kommende møder
 
-Ingen kommende møder med skolesager er offentliggjort.
+| Dato | Møde | Relevans |
+| --- | --- | --- |
+| 06-01-2027 | [Børne- og Skoleudvalget](https://dagsorden.glostrup.dk/meeting/4528) | Ekstra klasselokale på Nordvang (750.000 kr.) og nye kriterier for skolernes budgettildeling. Dagsorden. |
 
 ## Åbne sager
 
@@ -14,7 +16,8 @@ Ikke endeligt afgjort: kun indstillet af forvaltningen eller anbefalet af et udv
 
 | Dato | Udvalg | Sag | Kort | Mangler |
 | --- | --- | --- | --- | --- |
-| [25-11-2026](https://dagsorden.glostrup.dk/meeting/4492) | Kommunalbestyrelsen | [Kapacitet på Nordvang (i distriktssagen)](https://dagsorden.glostrup.dk/meeting/agendaitem/print/127076/208492) | 1 ekstra klasselokale i 2027, 2 i 2028. Pavillon pr. klasse: leje 3,5–4 mio. kr./2 år, køb 8,6 mio. kr. Finansiering i selvstændig sag. | Selvstændig sag |
+| [06-01-2027](https://dagsorden.glostrup.dk/meeting/4528) | Børne- og Skoleudvalget | [Ekstra klasselokale på Nordvang](https://dagsorden.glostrup.dk/meeting/agendaitem/print/127568/209484) | 1 klasselokale med grupperum på administrationsgangen til august 2027, ca. 750.000 kr. fra mindreforbrug på Leragergård. | Børne- og Skoleudvalget, Kommunalbestyrelsen |
+| [06-01-2027](https://dagsorden.glostrup.dk/meeting/4528) | Børne- og Skoleudvalget | [Kriterier for skolernes budgettildeling](https://dagsorden.glostrup.dk/meeting/agendaitem/print/127568/209480) | Budget efter klassebehov fra 2027/28; foreslås sendt i høring hos skolebestyrelserne. Nordvang/Ejby har fem 6. klasser med 91 elever. | Børne- og Skoleudvalget, høring |
 | [12-08-2026](https://dagsorden.glostrup.dk/meeting/4325) | Børne- og Skoleudvalget | [Ramme for politisk datarapportering](https://dagsorden.glostrup.dk/meeting/agendaitem/print/123611/203747) | Udsat, indtil ny direktør er ansat. | Ny behandling |
 | [24-06-2026](https://dagsorden.glostrup.dk/meeting/4293) | Kommunalbestyrelsen | [Evt. pavilloner på Nordvang](https://dagsorden.glostrup.dk/meeting/agendaitem/print/123101/203165) | Oversendt til budget 2027. Udfaldet ikke fundet i budgetsagen. | Afklaring |
 | [24-06-2026](https://dagsorden.glostrup.dk/meeting/4293) | Kommunalbestyrelsen | [Sikker skolevej, Ejby Mosevej](https://dagsorden.glostrup.dk/meeting/agendaitem/print/123101/203141) | Delte stier mellem Ejbydalsvej og Ejbytoften (4,85 mio. kr.) udskudt til budgetprocessen. | Finansiering |
